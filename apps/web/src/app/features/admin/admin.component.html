@@ -1,0 +1,32 @@
+<div class="p-8 text-slate-200">
+  <header class="flex items-center justify-between mb-8">
+    <h1 class="text-2xl font-semibold tracking-tight">Painel Admin</h1>
+    <div
+      class="text-sm px-4 py-2 rounded-lg border border-[#2d3148] bg-[#1a1d27] text-slate-400 cursor-pointer hover:bg-[#2d3148] transition-colors"
+      (click)="goToDashboard()"
+    >
+      ← Voltar ao Dashboard
+    </div>
+  </header>
+
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+    <div class="bg-[#1a1d27] border border-[#2d3148] rounded-xl p-6">
+      <h2 class="text-base font-semibold text-slate-100 mb-2">Dispositivos</h2>
+      <p class="text-sm text-slate-500 leading-relaxed">
+        Gerencie os dispositivos IoT conectados ao sistema.
+      </p>
+    </div>
+    <div class="bg-[#1a1d27] border border-[#2d3148] rounded-xl p-6">
+      <h2 class="text-base font-semibold text-slate-100 mb-2">Alertas</h2>
+      <p class="text-sm text-slate-500 leading-relaxed">
+        Configure regras e thresholds de alerta por dispositivo.
+      </p>
+    </div>
+    <div class="bg-[#1a1d27] border border-[#2d3148] rounded-xl p-6">
+      <h2 class="text-base font-semibold text-slate-100 mb-2">Configurações</h2>
+      <p class="text-sm text-slate-500 leading-relaxed">
+        Parâmetros globais da plataforma SmartMetrics.
+      </p>
+    </div>
+  </div>
+</div>
